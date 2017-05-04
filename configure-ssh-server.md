@@ -20,6 +20,6 @@ PasswordAuthentication yes
  
   diff sshd_config sshd_config.orig
 
-  ls -ltra
+systemctl restart sshd
 ```   
 
