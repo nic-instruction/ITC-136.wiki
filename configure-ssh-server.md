@@ -15,6 +15,7 @@ so that it becomes
 ```
 PasswordAuthentication yes
 ``` 
+```
    pwd
    ls -l
  
