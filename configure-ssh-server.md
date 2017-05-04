@@ -2,6 +2,7 @@
 ```bash
 apt-get install vim
 apt-get install openssh-server
+cd /etc/ssh
 ls -ltra
 vim sshd_config 
   cp sshd_config sshd_config.orig
