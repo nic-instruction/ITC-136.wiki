@@ -4,9 +4,17 @@ apt-get install vim
 apt-get install openssh-server
 cd /etc/ssh
 ls -ltra
-vim sshd_config 
   cp sshd_config sshd_config.orig
   vim sshd_config
+```
+The change you will make is to uncomment line 52: 
+```
+#PasswordAuthentication yes
+```
+so that it becomes 
+```
+PasswordAuthentication yes
+``` 
    pwd
    ls -l
  
